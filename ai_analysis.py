@@ -27,10 +27,14 @@ def analyse(cv: str, job: str, provider: str) -> Analysis:
     splitter = RecursiveCharacterTextSplitter(chunk_size=1500, chunk_overlap=200)
     chunks = splitter.split_text(cv)
 
-        # 2. Extract skills from every chunk
+    # 2. Extract skills from every chunk
     extractor = llm.with_structured_output(Skills)
     results = extractor.batch(
-        [f"List the skills shown in this part of a CV:\n\n{c}" for c in chunks]
+        [
+            "List the skills, tools, education and work experience "
+            f"(with dates) shown in this part of a CV:\n\n{c}"
+            for c in chunks
+        ]
     )
     skills = sorted({s for r in results for s in r.skills})
 
