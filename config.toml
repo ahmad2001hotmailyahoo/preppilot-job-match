@@ -1,0 +1,8 @@
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#F7F9F8"
+secondaryBackgroundColor = "#E6EFEC"
+textColor = "#14302A"
+baseRadius = "large"
+font = "Sora:https://fonts.googleapis.com/css2?family=Sora:wght@400;600&display=swap"
