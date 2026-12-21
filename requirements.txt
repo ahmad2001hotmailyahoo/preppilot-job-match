@@ -1,0 +1,7 @@
+streamlit
+langchain-openai
+langchain-google-genai
+langchain-text-splitters
+pydantic
+pypdf
+python-dotenv
